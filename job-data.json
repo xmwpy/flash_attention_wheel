@@ -1,0 +1,10 @@
+{
+  "data": [
+    {
+      "url": "https://github.com/xmwpy/flash_attention_wheel/releases/download/flash-attn-2.8.3-cu128-torch2.10-cp312/flash_attn-2.8.3-1gcc15cu128torch210abi1-cp312-cp312-linux_x86_64.whl",
+      "name": "flash_attn-2.8.3-1gcc15cu128torch210abi1-cp312-cp312-linux_x86_64.whl",
+      "sha256": "ab938b96de39ef04bfd55c0fe1c280e635789380275444ba9b5f024f9c12095b",
+      "gb": 0.25638714
+    }
+  ]
+}
